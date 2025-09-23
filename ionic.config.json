@@ -1,0 +1,7 @@
+{
+  "name": "rag-native-app",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular"
+}
