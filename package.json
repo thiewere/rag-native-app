@@ -29,7 +29,7 @@
     "@capacitor/status-bar": "7.0.3",
     "@ionic/angular": "^7.0.0",
     "ionicons": "^7.0.0",
-    "rag-native-module": "file:../rag-native-module",
+    "llama-cpp-capacitor": "^0.0.22",
     "rxjs": "~7.8.0",
     "tslib": "^2.3.0",
     "zone.js": "^0.14.4"
