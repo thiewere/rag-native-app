@@ -15,11 +15,14 @@
 
   <div id="container">
     <strong>Ready to create an app?</strong> 
-    <p><ion-button (click)="testLLM()">LLM Testen</ion-button></p>
+    <ion-input [(ngModel)]="llamaQuestion"></ion-input>
+    <p><ion-button (click)="testLLM()">LLM Testen</ion-button></p>   
+  </div>
+  
+  <div id="containerResponse">
+    <strong>LLM Response</strong> 
+     <p><ion-label>{{llamaResponse}}</ion-label></p>
   </div>
 </ion-content>
 
-<ion-footer>
-  <h4>LLM Response</h4> 
-  <ion-label>{{llamaResponse}}</ion-label>
-</ion-footer>
+

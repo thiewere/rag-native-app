@@ -12,6 +12,7 @@ import { initLlama } from 'llama-cpp-capacitor';
 export class HomePage {
 
   llamaResponse: string = 'Hier soll die Antwort erscheinen!';
+  llamaQuestion: string = 'Hello how are you today?';
 
   constructor() {
     //this.callEcho();
@@ -39,7 +40,7 @@ export class HomePage {
   async testLLM() {
         // Initialize a model
     const context = await initLlama({
-      model: '/path/to/your/model.gguf',
+      model: '/data/local/tmp/llm/ggml-model-q4_0.gguf',
       n_ctx: 2048,
       n_threads: 4,
       n_gpu_layers: 0,
@@ -47,7 +48,7 @@ export class HomePage {
 
     // Generate text
     const result = await context.completion({
-      prompt: "Hello, how are you today?",
+      prompt: this.llamaQuestion,
       n_predict: 50,
       temperature: 0.8,
     });
