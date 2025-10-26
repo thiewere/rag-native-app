@@ -24,13 +24,13 @@ export class HomePage {
     }
   }
 
-  async callSumme() {
-    try {
-      const {value} = await Rag.addTwoNumbers({value1: 24, value2: 26});
-      alert("Die Summe von den beiden Zahlen: " + value);
-    } catch (error) {
-      console.error("Erroorrr bei der Berechnung: ", error);
-    }
-  }
+  // async callSumme() {
+  //   try {
+  //     const {value} = await Rag.addTwoNumbers({value1: 24, value2: 26});
+  //     alert("Die Summe von den beiden Zahlen: " + value);
+  //   } catch (error) {
+  //     console.error("Erroorrr bei der Berechnung: ", error);
+  //   }
+  // }
 
 }
